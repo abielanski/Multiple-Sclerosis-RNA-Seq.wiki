@@ -14,9 +14,9 @@ We will strictly be working with the data that has been provided for us based on
 Proposed Solution
 Walk through a user experience to formalize your solution. Feel free to include many sub-sections and diagrams.
 1. The three experimental groups (comparisons) given to us (listed below which are on class servers) as gz files will be ran through Kallisto program.
-----> CFA group (negative control- no disease)
-----> EAE treated with vehicle group (EAE+Vehicle)
-----> EAE treated with Sephin1 group (EAE+Sephin1)
+* CFA group (negative control- no disease)
+* EAE treated with vehicle group (EAE+Vehicle)
+* EAE treated with Sephin1 group (EAE+Sephin1)
 2. The three output files produced by kallisto for each comparisons listed above will be then read in by Sleuth.
 3. A model will be produced by each of the comparisons by Sleuth which will be then used to perform differential expression analysis of gene isoforms.
 4. Using a web-based tool such as WebGestalt, the sleuth output will be used for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest.
