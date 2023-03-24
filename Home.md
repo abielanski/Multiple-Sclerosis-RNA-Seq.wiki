@@ -15,6 +15,7 @@ Our project consists of three main goals, which if met will deem the project as 
  1) Conduct three comparisons of differential expression analysis amongst the three data groups given to us (CFA vs. EAE+Vehicle | CFA vs. EAE+Sephin1 | EAE+Vehicle vs. EAE+Sephin1). 
 2) Check for variation of gene expression and enriched gene sets through gene set enrichment analysis. 
 3) Plot our results either on a volcano plot and/or a heatmap. 
+
 Depending on our findings Sephin1 may be considered as having therapeutic benefits as a treatment for delaying disease onset along with clinical symptoms in mice suffering from EAE.
  
 # Non-Goals:
