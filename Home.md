@@ -48,5 +48,5 @@ Vehicle+Sephin1
 
 April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
 	
-**Weekly milestone is subject to change
+**Weekly milestones are subject to change
 
