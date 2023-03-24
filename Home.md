@@ -6,7 +6,7 @@ Multiple sclerosis is deemed as an immune-mediated inflammatory demyelinating di
 
 Dr. Chen’s lab tested the effectiveness of Sephin1 in shielding oligodendrocytes against inflammatory stress. They confirmed that Sephin1 extended the duration of eIF2α phosphorylation in stressed primary oligodendrocyte cultures. By using the EAE (Experimental Autoimmune Encephalomyelitis) mouse model of MS, they demonstrated that Sephin1 delayed the onset of clinical symptoms, which correlated with an extended integrated stress response and reduced oligodendrocyte and axon loss. 
               
-> > ![image](https://user-images.githubusercontent.com/125702940/227606387-64a834a2-beed-48ac-aa00-978079e0c184.png)
+ ![image](https://user-images.githubusercontent.com/125702940/227606387-64a834a2-beed-48ac-aa00-978079e0c184.png)
 
 
 # Context:
