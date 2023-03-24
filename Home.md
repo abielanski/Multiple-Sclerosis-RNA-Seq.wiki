@@ -19,7 +19,7 @@ Our project consists of three main goals, which if met will deem the project as 
 Depending on our findings Sephin1 may be considered as having therapeutic benefits as a treatment for delaying disease onset along with clinical symptoms in mice suffering from EAE.
  
 # Non-Goals:
-We will strictly be working with the data that has been provided for us based on previous research. We plan on reporting our results back to Dr. Chen regardless of whether or not they align with our or her proposed hypothesis.  
+We will strictly be working with the data that Dr. Chen has provided for us based on previous research. We plan on reporting our results back to Dr. Chen regardless of whether or not they align with our or her proposed hypothesis.  
 
 # Proposed Solution:
 Walk through a user experience to formalize your solution. Feel free to include many sub-sections and diagrams.
