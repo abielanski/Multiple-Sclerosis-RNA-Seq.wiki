@@ -30,6 +30,8 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 3. A model will be produced by each of the comparisons by Sleuth which will be then used to perform differential expression analysis of gene isoforms.
 4. Using a web-based tool such as WebGestalt, the sleuth output will be used for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest.
 5. Differential expression analysis might include diagrams such as graph showing the significantly changed pathways, heatmaps, and/or volcano plot.
+![image](https://user-images.githubusercontent.com/125702940/227602490-c9045c8c-856c-4b2c-a132-7d6c82f58ff3.png)
+
 
 # Milestones: 
 March 13 & 20- Discussed the basis of our project, including background and hypothesis of Dr. Chen’s project. Began working on the input for the presentation slides and design doc.
