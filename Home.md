@@ -8,7 +8,7 @@ Dr. Chen’s lab tested the effectiveness of Sephin1 in shielding oligodendrocyt
 
 
 # Context:
-A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
+Multiple Sclerosis (MS)  is a degenerative disorder characterized by decreased mobility and motor function. It’s caused by the body’s own immune system attacking myelin, a protective coating that protects neurons. Without myelin, neurons degrade, and become incapable of properly functioning, thereby causing the symptoms seen in MS patients. Sephin1 is a molecule predicted to prolong a molecular pathway called the Integrated Stress Response, a pathway that can help save oligodendrocytes (a glial cell that helps produce myelin) from cytotoxins produced during inflammation. This could potentially serve as a treatment to MS- the exacerbation of the Integrated Stress Response saves oligodendrocytes, which help myelinate the neurons that get demyelinated in patients with MS.
 
 # Goals:
 Our project consists of three main goals, which if met will deem the project as an overall success.
@@ -22,7 +22,6 @@ Depending on our findings Sephin1 may be considered as having therapeutic benefi
 We will strictly be working with the data that Dr. Chen has provided for us based on previous research. We plan on reporting our results back to Dr. Chen regardless of whether or not they align with our or her proposed hypothesis.  
 
 # Proposed Solution:
-Walk through a user experience to formalize your solution. Feel free to include many sub-sections and diagrams.
 1. The three experimental groups (comparisons) given to us (listed below which are on class servers) as gz files will be ran through Kallisto program.
 * CFA group (negative control- no disease)
 * EAE treated with vehicle group (EAE+Vehicle)
@@ -33,5 +32,21 @@ Walk through a user experience to formalize your solution. Feel free to include 
 5. Differential expression analysis might include diagrams such as graph showing the significantly changed pathways, heatmaps, and/or volcano plot.
 
 # Milestones: 
-A list of measurable checkpoints. This is essential to determine if you are on-track to complete the project or if you are falling behind. My recommendation: determine your milestones after you have written the rest of your design doc. Weekly milestones are recommended as they will keep your team on task. Your team’s milestones will also be highlighted in your initial group presentation.
-I suggest you build a table with weeks as rows and group members as columns. In each cell, note what each person will plan to accomplish that week. The level of granularity for these tasks is up to you; this may be one ‘evolving’ section of the document as specifics of the functionality becomes clearer.
+March 13 & 20- Discussed the basis of our project, including background and hypothesis of Dr. Chen’s project. Began working on the input for the presentation slides and design doc.
+
+March 27- Use Sleuth to see if there is any differential expression in the 3 fastq files for each of the experimental groups. If no differential expression is present, then pick 1 of the fastq files from each group to run a Kallisto with a reference transcriptome (of transgenic mice) from NCBI.
+
+April 3- Run Kallisto for each experimental group (CFA, Vehicle, Sephin1) using a transgenic mice reference from NCBI as a reference transcriptome.
+
+April 10- Run Sleuth using the Kallisto output from the experimental groups to perform statistical tests for differential expression analysis:
+ 
+CFA+Vehicle
+
+CFA+Sephin1
+
+Vehicle+Sephin1
+
+April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
+	
+**Weekly milestone is subject to change
+
