@@ -52,6 +52,7 @@ CFA + Sephin1
 
 Vehicle + Sephin1
 -Led by Zarah and Ardit, tested by all members of the group 
+
 April 10- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
 -Led by Anna and Jackie, tested by all members of the group	
 **Weekly milestones are subject to change
