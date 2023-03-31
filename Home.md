@@ -38,7 +38,7 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 # Milestones: 
 March 13 & 20- Discussed the basis of our project, including background and hypothesis of Dr. Chen’s project. Began working on the input for the presentation slides and design doc.
 
-March 27- Use Sleuth to see if there is any differential expression in the 3 fastq files for each of the experimental groups. If no differential expression is present, then pick 1 of the fastq files from each group to run a Kallisto with a reference transcriptome (of transgenic mice) from NCBI.
+March 27- Used fastqc to check the quality of the fastq files for each of the experimental groups. Generated an index of the mouse transcriptome reference that Kallisto will use for quantification (reference transcriptome taken from Ensembl)
 
 April 3- Run Kallisto for each experimental group (CFA, Vehicle, Sephin1) using a transgenic mice reference from NCBI as a reference transcriptome.
 
