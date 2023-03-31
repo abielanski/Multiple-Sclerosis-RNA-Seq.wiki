@@ -40,9 +40,7 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 
 
 # Milestones: 
-March 13 & 20- Discussed the basis of our project, including background and hypothesis of Dr. Chen’s project. Began working on the input for the presentation slides and design doc. -Worked on by all members of the group.  
-
-March 27- Used fastqc to check the quality of the fastq files for each of the experimental groups. Generated an index of the mouse transcriptome reference that Kallisto will use for quantification (reference transcriptome taken from Ensembl). Ran Kallisto for each experimental group (CFA, Vehicle, & Sephin1) using a mice reference from Ensembl as a reference transcriptome. -Led by Ardit, tested by all members of the group
+![image](https://user-images.githubusercontent.com/125702940/229187273-938259d9-5df3-4a6c-a6f9-8e20356141d0.png)
 
 April 3 - Run Sleuth using the Kallisto output from the experimental groups to perform statistical tests for differential expression analysis:
  
@@ -55,5 +53,6 @@ Vehicle + Sephin1
 
 April 10- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
 -Led by Anna and Jackie, tested by all members of the group	
+
 **Weekly milestones are subject to change
 
