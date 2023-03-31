@@ -14,7 +14,7 @@ Multiple Sclerosis (MS)  is a degenerative disorder characterized by decreased m
 
 # Goals:
 Our project consists of three main goals, which if met will deem the project as an overall success.
- 1) Conduct three comparisons of differential expression analysis amongst the three data groups given to us (CFA vs. EAE+Vehicle | CFA vs. EAE+Sephin1 | EAE+Vehicle vs. EAE+Sephin1). 
+ 1) Conduct three comparisons of differential expression analysis amongst the three data groups given to us (CFA vs. EAE+Vehicle | CFA vs. EAE + Sephin1 | EAE + Vehicle vs. EAE + Sephin1). 
 2) Check for variation of gene expression and enriched gene sets through gene set enrichment analysis. 
 3) Plot our results either on a volcano plot and/or a heatmap. 
 
@@ -24,11 +24,15 @@ Depending on our findings Sephin1 may be considered as having therapeutic benefi
 We will strictly be working with the data that Dr. Chen has provided for us based on previous research. We plan on reporting our results back to Dr. Chen regardless of whether or not they align with our or her proposed hypothesis.  
 
 # Proposed Solution:
-1. The three experimental groups (comparisons) given to us (listed below which are on class servers) as gz files will be ran through Kallisto program.
+1. The three experimental groups given to us (listed below which are on class servers) as gz files will be ran through Kallisto program.
 * CFA group (negative control- no disease)
-* EAE treated with vehicle group (EAE+Vehicle)
-* EAE treated with Sephin1 group (EAE+Sephin1)
-2. The three output files produced by kallisto for each comparisons listed above will be then read in by Sleuth.
+* EAE treated with vehicle group (EAE + Vehicle)
+* EAE treated with Sephin1 group (EAE + Sephin1)
+2. The three output files produced by Kallisto for each experimental groups listed above will be then read in by Sleuth. Comparisons between the groups will be done using Sleuth.
+* CFA vs. EAE + Vehicle
+* CFA vs. EAE + Sephin1 
+* EAE + Vehicle vs. EAE + Sephin1
+
 3. A model will be produced by each of the comparisons by Sleuth which will be then used to perform differential expression analysis of gene isoforms.
 4. Using a web-based tool such as WebGestalt, the sleuth output will be used for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest.
 5. Differential expression analysis might include diagrams such as graph showing the significantly changed pathways, heatmaps, and/or volcano plot.
@@ -38,19 +42,17 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 # Milestones: 
 March 13 & 20- Discussed the basis of our project, including background and hypothesis of Dr. Chen’s project. Began working on the input for the presentation slides and design doc.
 
-March 27- Used fastqc to check the quality of the fastq files for each of the experimental groups. Generated an index of the mouse transcriptome reference that Kallisto will use for quantification (reference transcriptome taken from Ensembl)
+March 27- Used fastqc to check the quality of the fastq files for each of the experimental groups. Generated an index of the mouse transcriptome reference that Kallisto will use for quantification (reference transcriptome taken from Ensembl). Ran Kallisto for each experimental group (CFA, Vehicle, & Sephin1) using a mice reference from Ensembl as a reference transcriptome.
 
-April 3- Run Kallisto for each experimental group (CFA, Vehicle, Sephin1) using a transgenic mice reference from NCBI as a reference transcriptome.
-
-April 10- Run Sleuth using the Kallisto output from the experimental groups to perform statistical tests for differential expression analysis:
+April 3 - Run Sleuth using the Kallisto output from the experimental groups to perform statistical tests for differential expression analysis:
  
-CFA+Vehicle
+CFA + Vehicle
 
-CFA+Sephin1
+CFA + Sephin1
 
-Vehicle+Sephin1
+Vehicle + Sephin1
 
-April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
+April 10- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
 	
 **Weekly milestones are subject to change
 
