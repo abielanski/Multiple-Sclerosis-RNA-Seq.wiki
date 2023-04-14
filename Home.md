@@ -48,5 +48,6 @@ April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis
 
 **Weekly milestones are subject to change
 
-# Roadblocks
-
+# Roadblocks:
+Getting the correct outputs from Kallisto 
+Rewriting Sleuth code  
