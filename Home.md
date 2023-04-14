@@ -50,8 +50,11 @@ April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis
 
 # Roadblocks:
 March 27th: Getting the correct outputs from Kallisto and rewriting Sleuth code 
+
 -Kallisto: Defining sample groups and their corresponding FASTQ files
+
 -Unable to find any target data under the Qval and Pval filters we have placed when running Sleuth
 
 April 3rd & 10th: Producing the correct format of the sleuth output to be used in WebGestalt 
+
 -Converting transcript ids into gene ids to generate a file acceptable by WebGestalt
