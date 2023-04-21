@@ -43,8 +43,7 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 ![image](https://user-images.githubusercontent.com/125702940/232119055-fe9d61db-eeb5-4958-9b63-2a4013ea9a12.png)
 
 April 17- Run WebGestalt with the sleuth output for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots 
-
--Led by Anna and Jackie, tested by all members of the group	
+	
 
 **Weekly milestones are subject to change
 
