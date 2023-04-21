@@ -62,3 +62,5 @@ April 3rd & 10th: Producing the correct format of the sleuth output to be used i
 -Converting transcript ids into gene ids to generate a file acceptable by WebGestalt
 
 (troubleshooting attempt 1, 4/10): using BioMart to convert from Transcript IDs (output format from Sleuth) into Gene IDs (format required by WebGestalt).
+
+April 15: Attempting to use Biomart to convert target_id (transcript ids) that are in fdr05_results.csv to gene ids to generate a rnk file to be used in Webgestalt.
