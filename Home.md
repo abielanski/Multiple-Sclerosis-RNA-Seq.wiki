@@ -40,10 +40,8 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 
 
 # Milestones: 
-![image](https://user-images.githubusercontent.com/125702940/233714334-784961e0-db98-46c8-b889-234a7891b4f6.png) 
-
-April 24- Convert transcript IDs to gene IDs using Biomart. Utilize Wald test in sleuth to generate beta coefficients to create a table with gene IDs and their beta coefficients. Run WebGestalt using the table for gene set enrichment analysis that will allow for the extraction of biological insight from genes of interest and generate visualization plots.
-	
+![image](https://user-images.githubusercontent.com/125702940/236516938-b2216a65-e394-4435-8314-5b0026af1889.png)
+![image](https://user-images.githubusercontent.com/125702940/236517236-084557ab-7742-416d-979b-6f81e9656bd1.png)
 
 **Weekly milestones are subject to change
 
