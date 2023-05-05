@@ -65,4 +65,6 @@ April 3rd & 10th: Producing the correct format of the sleuth output to be used i
 
 April 15: Attempting to use Biomart to convert target_id (transcript ids) that are in fdr05_results.csv to gene ids to generate a rnk file to be used in Webgestalt.
 
-April 1: Had trouble splitting the initial combined RNK files into three RNK files which pertain to each of the three comparisons.
+May 1: Had trouble splitting the initial combined RNK files into three RNK files which pertain to each of the three comparisons.
+
+May 2-4: Could not find any FDR (qval) under 0.10
