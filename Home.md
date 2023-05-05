@@ -43,8 +43,6 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 ![image](https://user-images.githubusercontent.com/125702940/236518706-0bfa56b3-f201-4438-a73d-2704c07b2a2e.png)
 ![image](https://user-images.githubusercontent.com/125702940/236517236-084557ab-7742-416d-979b-6f81e9656bd1.png)
 
-**Weekly milestones are subject to change
-
 # Roadblocks and troubleshooting:
 
 March 27th: Getting the correct outputs from Kallisto and rewriting Sleuth code (resolved)
