@@ -40,7 +40,7 @@ We will strictly be working with the data that Dr. Chen has provided for us base
 
 
 # Milestones: 
-![image](https://user-images.githubusercontent.com/125702940/236516938-b2216a65-e394-4435-8314-5b0026af1889.png)
+![image](https://user-images.githubusercontent.com/125702940/236518706-0bfa56b3-f201-4438-a73d-2704c07b2a2e.png)
 ![image](https://user-images.githubusercontent.com/125702940/236517236-084557ab-7742-416d-979b-6f81e9656bd1.png)
 
 **Weekly milestones are subject to change
